@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Team Portfolio</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/black-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body id="myPage">
+    <!-- Sidebar on click -->
+    <aside
+      class="ucse-sidebar ucse-bar-block ucse-white ucse-card ucse-animate-left ucse-xxlarge"
+      style="display: none; z-index: 2"
+      id="mySidebar"
+    >
+      <a
+        href="javascript:void(0)"
+        onclick="ucse_close()"
+        class="ucse-bar-item ucse-button ucse-display-topright ucse-text-teal"
+        >Close
+        <i class="fa fa-remove"></i>
+      </a>
+      <a href="#" class="ucse-bar-item ucse-button">Link 1</a>
+      <a href="#" class="ucse-bar-item ucse-button">Link 2</a>
+      <a href="#" class="ucse-bar-item ucse-button">Link 3</a>
+      <a href="#" class="ucse-bar-item ucse-button">Link 4</a>
+      <a href="#" class="ucse-bar-item ucse-button">Link 5</a>
+    </aside>
+
+    <!-- Navbar -->
+    <nav class="ucse-top">
+      <div class="ucse-bar ucse-theme-d2 ucse-left-align">
+        <a
+          class="ucse-bar-item ucse-button ucse-hide-medium ucse-hide-large ucse-right ucse-hover-white ucse-theme-d2"
+          href="javascript:void(0);"
+          onclick="openNav()"
+          ><i class="fa fa-bars"></i
+        ></a>
+        <a href="#" class="ucse-bar-item ucse-button ucse-teal"
+          ><i class="fa fa-home ucse-margin-right"></i>Logo</a
+        >
+        <a
+          href="#team"
+          class="ucse-bar-item ucse-button ucse-hide-small ucse-hover-white"
+          >Team</a
+        >
+        <a
+          href="#work"
+          class="ucse-bar-item ucse-button ucse-hide-small ucse-hover-white"
+          >Work</a
+        >
+        <a
+          href="#pricing"
+          class="ucse-bar-item ucse-button ucse-hide-small ucse-hover-white"
+          >Price</a
+        >
+        <a
+          href="#contact"
+          class="ucse-bar-item ucse-button ucse-hide-small ucse-hover-white"
+          >Contact</a
+        >
+        <div class="ucse-dropdown-hover ucse-hide-small">
+          <button class="ucse-button" title="Notifications">
+            Dropdown <i class="fa fa-caret-down"></i>
+          </button>
+          <div class="ucse-dropdown-content ucse-card-4 ucse-bar-block">
+            <a href="#" class="ucse-bar-item ucse-button">Link</a>
+            <a href="#" class="ucse-bar-item ucse-button">Link</a>
+            <a href="#" class="ucse-bar-item ucse-button">Link</a>
+          </div>
+        </div>
+        <a
+          href="#"
+          class="ucse-bar-item ucse-button ucse-hide-small ucse-right ucse-hover-teal"
+          title="Search"
+          ><i class="fa fa-search"></i
+        ></a>
+      </div>
+
+      <!-- Navbar on small screens -->
+      <div
+        id="navDemo"
+        class="ucse-bar-block ucse-theme-d2 ucse-hide ucse-hide-large ucse-hide-medium"
+      >
+        <a href="#team" class="ucse-bar-item ucse-button">Team</a>
+        <a href="#work" class="ucse-bar-item ucse-button">Work</a>
+        <a href="#pricing" class="ucse-bar-item ucse-button">Price</a>
+        <a href="#contact" class="ucse-bar-item ucse-button">Contact</a>
+        <a href="#" class="ucse-bar-item ucse-button">Search</a>
+      </div>
+    </nav>
+
+    <!-- Image Header -->
+    <section class="ucse-display-container ucse-animate-opacity">
+      <img
+        src="./img/sailboat.jpg"
+        alt="boat"
+        style="width: 100%; min-height: 350px; max-height: 600px"
+      />
+      <div
+        class="ucse-container ucse-display-bottomleft ucse-margin-bottom"
+      >
+        <button
+          onclick="document.getElementById('id01').style.display='block'"
+          class="ucse-button ucse-xlarge ucse-theme ucse-hover-teal"
+          title="Go To ucse"
+        >
+          ucse
+        </button>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <section id="id01" class="ucse-modal">
+      <div class="ucse-modal-content ucse-card-4 ucse-animate-top">
+        <header class="ucse-container ucse-teal ucse-display-container">
+          <span
+            onclick="document.getElementById('id01').style.display='none'"
+            class="ucse-button ucse-teal ucse-display-topright"
+            ><i class="fa fa-remove"></i
+          ></span>
+          <h4>Oh snap! We just showed you a modal..</h4>
+          <h5>Because we can <i class="fa fa-smile-o"></i></h5>
+        </header>
+        <div class="ucse-container">
+          <p>Cool huh? Ok, enough teasing around..</p>
+          <p>
+            Go to our
+            <a class="ucse-text-teal" href="/ucsecss/default.asp"
+              >ucse Tutorial</a
+            >
+            to learn more!
+          </p>
+        </div>
+        <footer class="ucse-container ucse-teal">
+          <p>Modal footer</p>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Team Container -->
+    <section class="ucse-container ucse-padding-64 ucse-center" id="team">
+      <h2>OUR TEAM</h2>
+      <p>Meet the team - our office rats:</p>
+
+      <div class="ucse-row">
+        <br />
+
+        <div class="ucse-quarter">
+          <img
+            src="./img/avatar.jpg"
+            alt="Boss"
+            style="width: 45%"
+            class="ucse-circle ucse-hover-opacity"
+          />
+          <h3>Johnny Walker</h3>
+          <p>Web Designer</p>
+        </div>
+
+        <div class="ucse-quarter">
+          <img
+            src="./img/avatar.jpg"
+            alt="Boss"
+            style="width: 45%"
+            class="ucse-circle ucse-hover-opacity"
+          />
+          <h3>Rebecca Flex</h3>
+          <p>Support</p>
+        </div>
+
+        <div class="ucse-quarter">
+          <img
+            src="./img/avatar.jpg"
+            alt="Boss"
+            style="width: 45%"
+            class="ucse-circle ucse-hover-opacity"
+          />
+          <h3>Jan Ringo</h3>
+          <p>Boss man</p>
+        </div>
+
+        <div class="ucse-quarter">
+          <img
+            src="./img/avatar.jpg"
+            alt="Boss"
+            style="width: 45%"
+            class="ucse-circle ucse-hover-opacity"
+          />
+          <h3>Kai Ringo</h3>
+          <p>Fixer</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TODO: Work Row -->
+
+    <!-- Container -->
+    <section class="ucse-container" style="position: relative">
+      <a
+        onclick="ucse_open()"
+        class="ucse-button ucse-xlarge ucse-circle ucse-teal"
+        style="position: absolute; top: -28px; right: 24px"
+        >+</a
+      >
+    </section>
+
+    <!-- TODO: Pricing -->
+
+    <!-- TODO: Contact Container -->
+
+    <!-- Image of location/map -->
+    <img
+      src="./img/map.jpg"
+      class="ucse-image ucse-greyscale-min"
+      style="width: 100%"
+    />
+    <!-- Footer -->
+    <footer
+      class="ucse-container ucse-padding-32 ucse-theme-d1 ucse-center"
+    >
+      <h4>Follow Us</h4>
+      <a
+        class="ucse-button ucse-large ucse-teal"
+        href="javascript:void(0)"
+        title="Facebook"
+        ><i class="fa fa-facebook"></i
+      ></a>
+      <a
+        class="ucse-button ucse-large ucse-teal"
+        href="javascript:void(0)"
+        title="Twitter"
+        ><i class="fa fa-twitter"></i
+      ></a>
+      <a
+        class="ucse-button ucse-large ucse-teal"
+        href="javascript:void(0)"
+        title="Google +"
+        ><i class="fa fa-google-plus"></i
+      ></a>
+      <a
+        class="ucse-button ucse-large ucse-teal"
+        href="javascript:void(0)"
+        title="Google +"
+        ><i class="fa fa-instagram"></i
+      ></a>
+      <a
+        class="ucse-button ucse-large ucse-teal ucse-hide-small"
+        href="javascript:void(0)"
+        title="Linkedin"
+        ><i class="fa fa-linkedin"></i
+      ></a>
+      <p>
+        Powered by
+        <u>ucse</u>
+      </p>
+
+      <div
+        style="position: relative; bottom: 100px; z-index: 1"
+        class="ucse-tooltip ucse-right"
+      >
+        <span class="ucse-text ucse-padding ucse-teal ucse-hide-small"
+          >Go To Top</span
+        >
+        <a class="ucse-button ucse-theme" href="#myPage"
+          ><span class="ucse-xlarge">
+            <i class="fa fa-chevron-circle-up"></i></span
+        ></a>
+      </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
